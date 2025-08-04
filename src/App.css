@@ -1,0 +1,18 @@
+ .item-cart{
+    width: 100px;
+    height: 100px;
+    background-color: beige;
+    border: 1px solid black;
+   border-radius: 15px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+ }
+ .cart{
+    text-align: center;
+    background-color: aqua;
+    width: 200px;
+    height: 200px;
+    border-radius: 20px;
+ }
+ 
